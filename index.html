@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valorant Data Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Valorant Data Hub</h1>
+      <p>Statistiques en direct sur les agents, armes et maps.</p>
+      <button id="refreshBtn">Actualiser les données</button>
+    </header>
+
+    <main>
+      <section class="kpis" aria-label="Indicateurs principaux">
+        <article class="card">
+          <h2>Agents</h2>
+          <p id="agentsCount">--</p>
+        </article>
+        <article class="card">
+          <h2>Armes</h2>
+          <p id="weaponsCount">--</p>
+        </article>
+        <article class="card">
+          <h2>Maps</h2>
+          <p id="mapsCount">--</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Top agents (par rôle)</h2>
+        <ul id="agentList"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Armes les plus chères</h2>
+        <ol id="weaponList"></ol>
+      </section>
+
+      <section class="panel">
+        <h2>Maps disponibles</h2>
+        <div id="mapTags" class="tags"></div>
+      </section>
+
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

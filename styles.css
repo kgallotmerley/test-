@@ -1,0 +1,112 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1923;
+  --panel: #15212d;
+  --accent: #ff4655;
+  --text: #f4f5f6;
+  --muted: #9aa7b2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(160deg, #0f1923, #1d2e3c);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+main,
+.hero {
+  width: min(1000px, 92vw);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 3rem 0 1.5rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.hero p {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+button {
+  border: 0;
+  padding: 0.8rem 1rem;
+  border-radius: 0.6rem;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+.card,
+.panel {
+  background: color-mix(in oklab, var(--panel), black 8%);
+  border: 1px solid #2a3b4a;
+  border-radius: 1rem;
+}
+
+.card {
+  padding: 1rem;
+}
+
+.card p {
+  margin: 0.3rem 0 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.panel {
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid #41556a;
+  background: #223243;
+  font-size: 0.9rem;
+}
+
+#status {
+  margin: 1rem 0 2rem;
+  color: var(--muted);
+}

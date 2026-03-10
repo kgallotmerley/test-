@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"uuid":"a1","displayName":"Jett","role":{"displayName":"Duelist"},"displayIcon":"https://example.com/jett.png"},
+    {"uuid":"a2","displayName":"Sova","role":{"displayName":"Initiator"},"displayIcon":"https://example.com/sova.png"},
+    {"uuid":"a3","displayName":"Sage","role":{"displayName":"Sentinel"},"displayIcon":"https://example.com/sage.png"}
+  ]
+}

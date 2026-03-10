@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"uuid":"m1","displayName":"Ascent","splash":"https://example.com/ascent.jpg"},
+    {"uuid":"m2","displayName":"Bind","splash":"https://example.com/bind.jpg"},
+    {"uuid":"m3","displayName":"Haven","splash":"https://example.com/haven.jpg"}
+  ]
+}
